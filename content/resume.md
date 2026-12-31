@@ -13,7 +13,7 @@ Seoul, Republic of Korea\
 stgmessenger0809@gmail.com\
 
 ## Profile {.divider}
-
+- [Solved.ac]((https://solved.ac/u/plusplusc))
 - [GitHub](https://github.com/coderoutiner?tab=repositories)
 
 ## Experience {.divider}
