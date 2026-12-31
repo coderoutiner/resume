@@ -16,15 +16,10 @@ stgmessenger0809@gmail.com\
 - [Solved.ac](https://solved.ac/u/plusplusc)
 - [GitHub](https://github.com/coderoutiner?tab=repositories)
 
-## Experience {.divider}
+<!-- ## Experience {.divider}
 
-### None
+### Junior Software Engineer &mdash; PQC International -->
 
-<!-- ### Junior Software Engineer &mdash; PQC International
-
-#### Jan 2016 - Present
-
-- -->
 ## Projects {.divider}
 
 ### DDoS Medusa
