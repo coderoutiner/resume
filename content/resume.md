@@ -14,7 +14,7 @@ stgmessenger0809@gmail.com\
 
 ## Profile
 
-[GitHub](https://github.com/coderoutiner?tab=repositories)\
+- [GitHub](https://github.com/coderoutiner?tab=repositories)
 
 ## Experience {.divider}
 
@@ -31,7 +31,7 @@ stgmessenger0809@gmail.com\
 
 #### March 2024 - June 2025
 
-[DDoS-Medusa](https://github.com/jitria/DDOS)\
+- [DDoS-Medusa](https://github.com/jitria/DDOS)
 
 - Monitoring and Blocking DDoS Attacks on real time. Blocking packets via designating IP or MAC Address(contributed reducing processing overhead using XDP programming)
 
@@ -45,7 +45,7 @@ stgmessenger0809@gmail.com\
 
 ## Technical skills {.divider}
 
-## Double Skills Section {.hide}
+## Triple Skills Section {.hide}
 
 ### CS knowledge {.col .left}
 
