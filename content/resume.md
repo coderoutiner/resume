@@ -12,6 +12,10 @@ Seoul, Republic of Korea\
 82+ 010-9476-9405\
 stgmessenger0809@gmail.com\
 
+## Profile
+
+[GitHub](https://github.com/coderoutiner?tab=repositories)
+
 ## Experience {.divider}
 
 ### None
@@ -21,11 +25,6 @@ stgmessenger0809@gmail.com\
 #### Jan 2016 - Present
 
 - -->
-
-## Profile
-
-[GitHub](https://github.com/coderoutiner?tab=repositories)
-
 ## Projects {.divider}
 
 ### DDoS Medusa
