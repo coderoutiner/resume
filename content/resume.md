@@ -22,6 +22,10 @@ stgmessenger0809@gmail.com\
 
 - -->
 
+## Profile
+
+[GitHub](https://github.com/coderoutiner?tab=repositories)
+
 ## Projects {.divider}
 
 ### DDoS Medusa
@@ -41,17 +45,11 @@ stgmessenger0809@gmail.com\
 
 ## Technical skills {.divider}
 
-## Triple Skills Section {.hide}
+## Double Skills Section {.hide}
 
-### Algorithm {.col .left}
+### CS knowledge {.col .left}
 
-datastructure\
-graph\
-dynamic program\
-greedy\
-
-### CS knowledge {.col .center}
-
+Algorithm\
 process & thread sync\
 memory & time complexity\
 SQL query & DB normalization\
