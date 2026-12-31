@@ -15,8 +15,10 @@ stgmessenger0809@gmail.com\
 ## Profile {.divider}
 
 - [Solved.ac](https://solved.ac/u/plusplusc)
+- https://solved.ac/u/plusplusc
 
 - [GitHub](https://github.com/coderoutiner?tab=repositories)
+- https://github.com/coderoutiner?tab=repositories
 
 ## Experience {.divider}
 
@@ -29,6 +31,7 @@ stgmessenger0809@gmail.com\
 #### March 2024 - June 2025
 
 - [DDoS-Medusa](https://github.com/jitria/DDOS)
+- https://github.com/jitria/DDOS
 
 - Monitoring and Blocking DDoS Attacks on real time. Blocking packets via designating IP or MAC Address(contributed reducing processing overhead using XDP programming)
 
@@ -46,14 +49,20 @@ stgmessenger0809@gmail.com\
 
 ### CSknowledge {.col .left}
 
-Algorithm\
 process & thread sync\
 memory & time complexity\
 SQL query & DB normalization\
 
-### ETC {.col .middle}
+### Algorithm {.col .middle}
 
-Communication\
+datastructure\
+graph\
+dynamic\
+greedy\
+
+### ETC {.col .right}
+
+Git\
 Calculus\
 Discrete Mathematics\
 Linear Algebra\
