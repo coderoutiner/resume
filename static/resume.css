@@ -94,7 +94,7 @@ h4 {
     display: block;
     height: 1px;
     left: 0;
-    position: absolute;
+    position: relative;
     top: 74%;
     width: 100%;
     z-index: 0;
