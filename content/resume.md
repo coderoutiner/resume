@@ -13,12 +13,14 @@ Seoul, Republic of Korea\
 stgmessenger0809@gmail.com\
 
 ## Profile {.divider}
+
 - [Solved.ac](https://solved.ac/u/plusplusc)
+
 - [GitHub](https://github.com/coderoutiner?tab=repositories)
 
-<!-- ## Experience {.divider}
+## Experience {.divider}
 
-### Junior Software Engineer &mdash; PQC International -->
+### None
 
 ## Projects {.divider}
 
@@ -42,7 +44,7 @@ stgmessenger0809@gmail.com\
 
 ## Triple Skills Section {.hide}
 
-### CS knowledge {.col .left}
+### CSknowledge {.col .left}
 
 Algorithm\
 process & thread sync\
